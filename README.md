@@ -1,16 +1,63 @@
-## Hi there 👋
+<h1 align="center">🤖 n3z — Robot King 👑</h1>
+<p align="center"><em>D3 Labz Creator · N3Z_H1V3 source</em></p>
 
-<!--
-**dillonfaulk/dillonfaulk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### About Me
 
-Here are some ideas to get you started:
+🦾 **Robotics Builder**  
+Working on legged robots, from tiny biped ducks to humanoids and quadrupeds.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 **Reinforcement Learning for Robots**  
+Training sim-to-real locomotion policies in `Isaac Lab` and `MuJoCo Warp` (PPO + AMP) with live `ROS2` teleop bridges.
+
+🌳 **Autonomous AI Agents**  
+Following autonomous agent frameworks like Nüwa and sapper-v2 (forked, credited below) for future H1V3 integration.
+
+🛠️ **Open Hardware Tinkerer**  
+Studying open-source robot hardware and building on it for H1V3.
+
+---
+
+<h3 align="center">🚀 My Projects 🚀</h3>
+
+<table align="center">
+  <thead>
+    <tr><th>Project</th><th>Description</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/dillonfaulk/H1V3-RobotPolicies"><b>H1V3-RobotPolicies</b></a></td>
+      <td>RL policies for asimov-1, v1x1, BDX-R and Microduck with ROS2 teleop and sim-to-real pipelines.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dillonfaulk/v1x1_gait"><b>v1x1_gait</b></a></td>
+      <td>v1x1 gait engine v0.1.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dillonfaulk/v1x1_description"><b>v1x1_description</b></a></td>
+      <td>v1x1 URDF, STL files, RViz configs and launch files.</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+<h3 align="center">🧊 Forked &amp; On Ice 🧊</h3>
+<p align="center"><em>Not my code. These are forks of other people's work, kept for future H1V3 integration. All credit goes to the original authors.</em></p>
+
+| Fork | Original |
+| --- | --- |
+| h1v3-sapper-v2 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) |
+| h1v3-nvwabase | [N1nEmAn/nvwabase](https://github.com/N1nEmAn/nvwabase) |
+| h1v3-teardown | [elvarofficial/teardown](https://github.com/elvarofficial/teardown) |
+| microduck, microduck_rl | [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck), [microduck_rl](https://github.com/pollen-robotics/microduck_rl) |
+| xgoduck_hardware, xgoduck_rl, xgoduck_runtime_arduino | [LuwuDynamics](https://github.com/LuwuDynamics) |
+| RoboDojo | [RoboDojo-Benchmark/RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) |
+| asimov-1 | [menloresearch/asimov-1](https://github.com/menloresearch/asimov-1) |
+| BDX-R-IsaacLab | [BDX-R/BDX-R-IsaacLab](https://github.com/BDX-R/BDX-R-IsaacLab) |
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dillonfaulk&show_icons=true&theme=dark" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dillonfaulk&layout=compact&theme=dark" height="150" />
+</p>
