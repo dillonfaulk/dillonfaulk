@@ -10,7 +10,7 @@ Working on legged robots, from tiny biped ducks to humanoids and quadrupeds.
 Training sim-to-real locomotion policies in `Isaac Lab` and `MuJoCo Warp` (PPO + AMP) with live `ROS2` teleop bridges.
 
 🌳 **Autonomous AI Agents**  
-Following autonomous agent frameworks like Nüwa and sapper-v2 (forked, credited below) for future H1V3 integration.
+Building the H1V3 autonomous agent runtime and GPU cluster tooling for future humanoid and robotics integration.
 
 🛠️ **Open Hardware Tinkerer**  
 Studying open-source robot hardware and building on it for H1V3.
@@ -27,6 +27,14 @@ Studying open-source robot hardware and building on it for H1V3.
     <tr>
       <td><a href="https://github.com/dillonfaulk/H1V3-RobotPolicies"><b>H1V3-RobotPolicies</b></a></td>
       <td>RL policies for asimov-1, v1x1, BDX-R and Microduck with ROS2 teleop and sim-to-real pipelines.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dillonfaulk/h1v3-runtime"><b>h1v3-runtime</b></a></td>
+      <td>Local sovereign agent runtime for the H1V3 substrate.</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/dillonfaulk/.h1v3-TowerCluster"><b>.h1v3-TowerCluster</b></a></td>
+      <td>H1V3 runtime agents running on an NVIDIA GPU cluster.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/dillonfaulk/v1x1_gait"><b>v1x1_gait</b></a></td>
@@ -49,8 +57,11 @@ Studying open-source robot hardware and building on it for H1V3.
 | h1v3-sapper-v2 | [N1nEmAn/sapper-v2](https://github.com/N1nEmAn/sapper-v2) |
 | h1v3-nvwabase | [N1nEmAn/nvwabase](https://github.com/N1nEmAn/nvwabase) |
 | h1v3-teardown | [elvarofficial/teardown](https://github.com/elvarofficial/teardown) |
-| microduck, microduck_rl | [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck), [microduck_rl](https://github.com/pollen-robotics/microduck_rl) |
+| microduck, microduck_rl, microduck_yocto, microduck_emotions | [Pollen Robotics/microduck](https://github.com/pollen-robotics/microduck), [microduck_rl](https://github.com/pollen-robotics/microduck_rl), [microduck_yocto](https://github.com/pollen-robotics/microduck_yocto), [microduck_emotions](https://github.com/pollen-robotics/microduck_emotions) |
 | xgoduck_hardware, xgoduck_rl, xgoduck_runtime_arduino | [LuwuDynamics](https://github.com/LuwuDynamics) |
+| linker-sim-isaac, linker-sim-assets | [linker-bot/linker-sim-isaac](https://github.com/linker-bot/linker-sim-isaac), [linker-bot/linker-sim-assets](https://github.com/linker-bot/linker-sim-assets) |
+| mujoco_ros2_control | [ros-controls/mujoco_ros2_control](https://github.com/ros-controls/mujoco_ros2_control) |
+| portal | [livekit/portal](https://github.com/livekit/portal) |
 | RoboDojo | [RoboDojo-Benchmark/RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) |
 | asimov-1 | [menloresearch/asimov-1](https://github.com/menloresearch/asimov-1) |
 | BDX-R-IsaacLab | [BDX-R/BDX-R-IsaacLab](https://github.com/BDX-R/BDX-R-IsaacLab) |
