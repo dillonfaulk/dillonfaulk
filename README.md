@@ -29,12 +29,12 @@ Studying open-source robot hardware and building on it for H1V3.
       <td>RL policies for asimov-1, v1x1, BDX-R and Microduck with ROS2 teleop and sim-to-real pipelines.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/dillonfaulk/h1v3-runtime"><b>h1v3-runtime</b></a></td>
-      <td>Local sovereign agent runtime for the H1V3 substrate.</td>
+      <td><b>h1v3-runtime</b></td>
+      <td>Private; local sovereign agent runtime for the H1V3 substrate, currently in development.</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/dillonfaulk/.h1v3-TowerCluster"><b>.h1v3-TowerCluster</b></a></td>
-      <td>H1V3 runtime agents running on an NVIDIA GPU cluster.</td>
+      <td><b>.h1v3-TowerCluster</b></td>
+      <td>Private; H1V3 runtime agents running on an NVIDIA GPU cluster, currently in development.</td>
     </tr>
     <tr>
       <td><a href="https://github.com/dillonfaulk/v1x1_gait"><b>v1x1_gait</b></a></td>
